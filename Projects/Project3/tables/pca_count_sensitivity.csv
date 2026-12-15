@@ -1,0 +1,4 @@
+PCA scenario,Input measures,Nine-PC variance (%),Silhouette in fitted PC space,ARI vs full,Smallest cluster,High-activity cluster listings,Shared share of combined high-activity groups (%)
+Published full model,20,82.69107,0.19315,1.0,2819,2819,100.0
+Omit museum count,19,83.30306,0.17323,0.83197,2918,3064,88.98169
+Omit seven neighborhood counts,13,91.11825,0.15839,0.3313,3327,3327,72.01231

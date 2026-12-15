@@ -1,0 +1,13 @@
+Group ID,PCA scenario,minimum_nights,estimated_occupancy_l365d,price_num,museums_1km,Listings
+0,Published full model,30.0,0.0,127.53,0.0,2909
+1,Published full model,1.0,255.0,287.0,1.0,2819
+2,Published full model,30.0,0.0,316.53,4.0,6287
+3,Published full model,30.0,0.0,112.4,0.0,7391
+0,Omit museum count,30.0,0.0,103.805,0.0,7004
+1,Omit museum count,30.0,0.0,309.99,4.0,6420
+2,Omit museum count,30.0,0.0,128.08499999999998,0.0,2918
+3,Omit museum count,1.0,255.0,298.0,1.0,3064
+0,Omit seven neighborhood counts,30.0,60.0,126.945,1.0,6756
+1,Omit seven neighborhood counts,30.0,0.0,458.0,4.0,4475
+2,Omit seven neighborhood counts,1.0,255.0,292.4,1.0,3327
+3,Omit seven neighborhood counts,30.0,0.0,117.945,0.0,4848
