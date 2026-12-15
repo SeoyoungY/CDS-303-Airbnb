@@ -6,7 +6,7 @@
 We apply a four-step explainable cluster analysis framework (preprocessing → dimensionality reduction → clustering → classification for explainability) to New York City Airbnb listing data. Our goal is not only to group listings into profiles but also to explain *what characterizes* each profile, using a classifier trained on the resulting cluster labels.
 
 ## Research Question
-> Can New York City Airbnb listings be grouped into distinct profiles based on nightly price, availability (30- and 365-day), and minimum-night requirements, and to what extent do room type, borough, host listing count, and license status explain these profiles?
+> How do NYC Airbnb listings differ in their surroundings (nearby restaurants, museums, parks, transit, airports, competing Airbnb listings, building type, local rent, NYPD reports, and 311 noise complaints), in the settings a host controls (nightly price, minimum stay, calendar availability, and guest capacity), and in their booking activity (reviews and estimated booked nights in the past year), and which of these characteristics vary together?
 
 ## Dataset
 | Item | Details |
